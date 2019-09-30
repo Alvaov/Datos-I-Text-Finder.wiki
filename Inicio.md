@@ -1,0 +1,3 @@
+# Descripción del problema 
+
+Consiste en la construcción de una aplicación de escritorio en la cual el usuario será capaz de agregar o eliminar archivos de texto que sean pertenecientes a los formatos txt, doct y pdf a una biblioteca, que deberá parsear cada nuevo documento y debe permitir al usuario buscar en aquellos documentos de la biblioteca una palabra o frase y mostrar todas las apariciones de estas palabras y los textos que estén aledaños a esta palabra. Debe permitir además abrir el archivo ubicado en la aparición de estas palabras. Así como ordenar los archivos ya sea por nombre, fecha de creación o tamaño según lo quiera el usuario. 

@@ -7,6 +7,8 @@
 * Añadir carpetas con archivos de texto a la biblioteca.
 * Eliminar archivos de texto de la biblioteca.
 * Eliminar carpetas de archivos de texto de la biblioteca.
+* Actualizar el treeView con los nuevos elementos restantes.
+* Recalcular el árbol con los documentos restantes.
 * Validar formatos para los archivos de texto.
 
 2. Yo como usuario quiero ver cual archivo o carpeta estoy agregando a la aplicación para así tener un control de que voy agregando.
@@ -72,12 +74,13 @@
 * Accesar el documento respectivo desde el resultado que se solicite.
 * Cargar el texto del documento correspondiente.
 * Mostrar el texto en una nueva ventana al usuario.
+* Mostrar en la primera posición de la coincidencia buscada.
 
 12. Yo como usuario quiero editar archivos desde la aplicación para poder actualizar los archivos.
 
 * Habilitar la opción al usuario de editar archivos.
 * Mostrar el texto editable en una nueva ventana.
-* Permitir guardar los cambios.
+* Permitir guardar los cambios realizados.
 * Realizar los cambios correspondientes en el archivo de la biblioteca editado.
 * Permitir cancelar la edición al usuario.
 

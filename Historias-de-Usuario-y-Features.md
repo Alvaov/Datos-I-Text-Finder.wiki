@@ -35,8 +35,8 @@
 * Permitir al usuario ingresar su búsqueda.
 * Identificar si se busca una palabra, una frase o ambas.
 * Permitir al usuario seleccionar palabras específicas de toda la frase digitada.
-* Realizar la búsqueda según lo que el usuario especificó.
-* Buscar según la entrada del usuario en el árbol binario de búsqueda elemento.
+* Realizar la búsqueda de palabras.
+* Realizar la búsqueda de frases.
 
 6. Yo como usuario quiero ver extractos donde aparezca la palabra que busco para comprender el contexto en el que se utiliza la palabra. 
 

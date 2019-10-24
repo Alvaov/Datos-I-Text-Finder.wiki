@@ -20,10 +20,10 @@ https://youtu.be/8oCjWIJJI9c
 
 Es una estructura de datos jerárquica perteneciente a la familia de árboles con la diferencia que solo acepta un máximo de dos hijos y estos se colocan de manera que el izquierdo sea menor al padre y el derecho sea mayor al padre, de esta forma se hace posible realizar una búsqueda rápida en el árbol pues permite descartar la mitad de las opciones con una sola evaluación, es una estructura bastante eficiente que combina las ventajas de inserción rápida como las listas enlazadas y un acceso indexado como los arrays. En este contexto fue utilizado de manera que cada elemento del árbol es una palabra de los archivos indexados, realizando las comparación por palabras utilizando sus caracteres. Posee una raíz de la cual parten los demás archivos que se vayan a añadir.
 
-#Nodo árbol 
+# Nodo árbol 
 
 Estructura de datos que posee dos referencias, una al hijo izquierdo y otra al hijo derecho, ambos son nodos. Este nodo posee un tipado T que le permite contener cualquier tipo de dato, fue creado con el fin de ser la estructura que compone el árbol binario de búsqueda.
 
-#Stash
+# Stash
 
 Estructura de datos creada debido a la implementación de la solución, contiene diversos elementos requeridos tales como el valor de la palabra, el File al cuál pertenece, y un índice que permite encontrar la palabra dentro del texto original

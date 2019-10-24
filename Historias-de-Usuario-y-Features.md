@@ -11,7 +11,7 @@
 
 2. Yo como usuario quiero ver cual archivo o carpeta estoy agregando a la aplicación para así tener un control de que voy agregando.
 
-* Crear TreeView.
+* Crear e implementar TreeView.
 * Mostrar los archivos que contiene la carpeta.
 * Actualizar TreeView si se añaden elementos.
 * Actualizar TreeView si se eliminan elementos.

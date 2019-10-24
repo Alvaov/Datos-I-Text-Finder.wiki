@@ -1,5 +1,5 @@
-# Lista doblemente enlazada <T>
+# Lista doblemente enlazada tipo T
 
-# Nodo <T>
+# Nodo tipo T
 
 # Árbol binario de Búsqueda

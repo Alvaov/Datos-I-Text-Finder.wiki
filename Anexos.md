@@ -5,3 +5,4 @@ A través de consultas con el profesor se alcanzaron los permisos necesarios par
 Se dieron los permisos para la utilización de lambdas
 
 # Patrón de diseño implementado
+
